@@ -27,14 +27,14 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
             src="https://custom-icon-badges.demolab.com/badge/Minas Gerais-BRA-green?style=for-the-badge&logo=location&logoColor=white"
         />
     </a>
-    <a href="https://github.com/IsabelaSouzss?tab=repositories">
-        <img 
-            alt="Meu Repositório" 
-            title="GitHub" 
-            src="https://custom-icon-badges.demolab.com/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIsabelaSouzss&query=%24.public_repos&label=GitHub&color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&logoColor=white"
+     <a href="https://github.com/IsabelaSouzss?tab=repositories">
+        <img
+            alt="Meu Repositório"
+            title="Repositórios públicos"
+            src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIsabelaSouzss&query=%24.public_repos&label=GitHub&color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&logoColor=white"
         />
     </a>
-</p>
+    </p>
 
 ---
 
