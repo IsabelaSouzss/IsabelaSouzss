@@ -1,44 +1,53 @@
-# 👩🏻‍💻 Isabela de Souza
+# 👩🏾‍💻 Isabela de Souza
 
 **`Graduanda em Ciência da Computação`**
 
-Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixonada por tecnologia. Atualmente estou cursando Ciência da Computação pelo Instituto Federal de Minas Gerais. Desde pequena já queria me tornar cientista da computação e trabalhar com as letrinhas coloridas que se vê em filme.
+Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixonada por tecnologia. Atualmente estou cursando Ciência da Computação pelo Instituto Federal de Minas Gerais. Desde pequena já queria me tornar cientista da computação e trabalhar com as letrinhas coloridas que se vê em filmes.
 
 <p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
+    <a href="https://www.linkedin.com/in/isabela-souza-ss/">
+    <img
+        alt="LinkedIn"
+        title="LinkedIn"
+        src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin (1):::&logoColor=white"
+    />
+</a>
+</a>
+    <a href="mailto:contatoisabelasouzas@gmail.com">
         <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@larissakich">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
+            alt="Entre em contato" 
+            title="E-mail" 
+            src="https://custom-icon-badges.demolab.com/badge/-contatoisabelasouzas@gmail.com-red?style=for-the-badge&logo=mention&logoColor=white"
         />
     </a> 
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+    <a href="https://www.google.com/maps/place/minas+gerais/data=!4m2!3m1!1s0xa690a165324289:0x112170c9379de7b3?sa=X&ved=1t:155783&ictx=111">
         <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            alt="Localização" 
+            title="Estado e País" 
+            src="https://custom-icon-badges.demolab.com/badge/Minas Gerais-BRA-green?style=for-the-badge&logo=location&logoColor=white"
         />
     </a>
-    <a href="https://github.com/Larissakich?tab=followers">
+    <a href="https://github.com/IsabelaSouzss?tab=repositories">
         <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            alt="Meu Repositório" 
+            title="GitHub" 
+            src="https://custom-icon-badges.demolab.com/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIsabelaSouzss&query=%24.public_repos&label=GitHub&color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&logoColor=white"
         />
     </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### ⌨️ Linguagens e Tecnologias
 
+<img
+  align="left"
+  alt="C"
+  title="C"
+  width="30px"
+  style="padding-right: 10px;"
+  src="https://commons.wikimedia.org/wiki/Special:Redirect/file/C_Language_Logo.svg"
+/>
 <img 
     align="left" 
     alt="HTML"
@@ -81,76 +90,13 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
 />
 <img 
     align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Git" 
     title="Git"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+
 
 <br/>
 <br/>
@@ -163,14 +109,14 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=IsabelaSouzss&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
 
 <img 
       align="left" 
       alt="GitHub Stats" 
       height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsabelaSouzss&theme=transparent&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
 
 </p>
