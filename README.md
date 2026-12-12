@@ -13,7 +13,7 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
     />
 </a>
 </a>
-    <a href="mailto:contato@empresa.com">
+    <a href="mailto:contatoisabelasouzas@gmail.com">
         <img 
             alt="Entre em contato" 
             title="E-mail" 
