@@ -9,7 +9,7 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
     <img
         alt="LinkedIn"
         title="LinkedIn"
-        src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin (1):::&logoColor=white"
+        src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
     />
 </a>
 </a>
