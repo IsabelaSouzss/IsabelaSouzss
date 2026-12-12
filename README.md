@@ -13,13 +13,13 @@ Meu nome é Isabela de Souza, tenho 21 anos, sou mineira belorizontina e apaixon
     />
 </a>
 </a>
-    <a href="mailto:contatoisabelasouzas@gmail.com">
+    <a href="https://google.com" target="_blank">
         <img 
             alt="Entre em contato" 
             title="E-mail" 
-            src="https://custom-icon-badges.demolab.com/badge/-mailto:contatoisabelasouzas@gmail.com-red?style=for-the-badge&logo=mention&logoColor=white"
-        />
-    </a> 
+            src="https://custom-icon-badges.demolab.com/badge/-contatoisabelasouzas@gmail.com-red?style=for-the-badge&logo=mention&logoColor=white"
+            />
+    </a>
     <a href="https://www.google.com/maps/place/minas+gerais/data=!4m2!3m1!1s0xa690a165324289:0x112170c9379de7b3?sa=X&ved=1t:155783&ictx=111">
         <img 
             alt="Localização" 
